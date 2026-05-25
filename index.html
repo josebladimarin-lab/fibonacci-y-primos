@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fibonacci y Primos en la Vida Real</title>
+    <link rel="stylesheet" href="estilos/style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Fibonacci y primos: Población y Seguridad</h1>
+        <h2>Desarrollado por: Jose Bladimir Marin Cusi</h2>
+    </header>
+
+    <main>
+        <section>
+            <h3>1. Crecimiento de Población (Fibonacci)</h3>
+            <p>Simulador del crecimiento de una población de conejos a lo largo del tiempo basándonos en la serie de Fibonacci.</p>
+        </section>
+        <section class="caja-interactiva">
+            <form id="formulario-crecimiento">
+                <label for="meses">Meses a simular:</label>
+                <input type="number" id="meses" min="1" placeholder="Ejemplo: 12" required>
+                <button type="submit">Calcular Crecimiento</button>
+            </form>
+            <div id="resultado"></div>
+        </section>
+
+        <section>
+            <h3>2. Números Primos: seguridad</h3>
+            <p>En criptografía, los números primos son esenciales para generar claves de seguridad fuertes porque solo son divisibles entre 1 y sí mismos.</p>
+        </section>
+
+        <section class="caja-interactiva caja-primos">
+            <form id="formulario-primos">
+                <label for="numero-seguridad">Ingresa un número para crear tu clave:</label>
+                <input type="number" id="numero-seguridad" min="1" placeholder="Ejemplo: 7" required>
+                <button type="submit" id="btn-verificar">Verificar Seguridad</button>
+            </form>
+            <div id="resultado-primos"></div>
+        </section>
+        
+    </main>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
